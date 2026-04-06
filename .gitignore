@@ -1,0 +1,52 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/dist/
+/build/
+
+# Environment files
+.env
+.env.*
+
+# Vite cache
+.vite/
+
+# Dependency directories for monorepo packages
+/client/node_modules/
+/server/node_modules/
+
+# Client build output
+/client/dist/
+
+# Server build output / runtime files
+/server/dist/
+/server/build/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Mac files
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
